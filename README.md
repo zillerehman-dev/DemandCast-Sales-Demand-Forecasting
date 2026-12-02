@@ -2,9 +2,8 @@
 
 Daily demand forecasts for 1,115 Rossmann drugstores, 4–12 weeks ahead, with prediction intervals, a fair comparison of five forecasting models and an inventory order planner, delivered as a Streamlit dashboard.
 
-**Live Demo:** [ADD_ACTUAL_STREAMLIT_URL]
-**Demo Video:** [ADD_ACTUAL_LOOM_OR_YOUTUBE_URL]
-**GitHub Repository:** [ADD_ACTUAL_GITHUB_REPOSITORY_URL]
+**Live Demo:** https://demandcast-sales-demand-forecasting-g4qx7qumzcyymtjkt9t2fu.streamlit.app/ 
+**Demo Video:** https://www.loom.com/share/09cdfa355d874fc4b950d992c272fb67
 
 ![Overview](assets/screenshots/01_overview.png)
 
@@ -270,15 +269,3 @@ Kaggle competition data comes with competition rules that you accept on download
 - Hierarchical reconciliation (for example MinT) for calibrated store-type and chain intervals
 - Automatic detection of store refurbishments and level shifts
 
-## Author
-
-**[YOUR_NAME]**
-GitHub: https://github.com/zillerehman-dev · LinkedIn: https://www.linkedin.com/in/zillerehman05/
-
-## Learning resources
-
-- Hyndman & Athanasopoulos, *Forecasting: Principles and Practice*: https://otexts.com/fpp3/
-- statsmodels time series: https://www.statsmodels.org/stable/tsa.html
-- Prophet quick start: https://facebook.github.io/prophet/docs/quick_start.html
-- LightGBM docs: https://lightgbm.readthedocs.io/en/stable/
-- Streamlit docs: https://docs.streamlit.io/
