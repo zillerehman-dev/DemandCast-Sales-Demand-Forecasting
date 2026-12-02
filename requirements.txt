@@ -1,0 +1,8 @@
+# Dashboard (Streamlit Community Cloud) - the app only reads precomputed artifacts
+streamlit>=1.50,<2
+pandas>=2.2
+numpy>=1.26
+plotly>=5.20
+
+# Training libraries are only needed to re-run DemandCast.ipynb, not for the app:
+# pip install matplotlib seaborn scikit-learn statsmodels prophet lightgbm holidays joblib jupyter
