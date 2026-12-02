@@ -1,0 +1,10 @@
+{
+  "dataset": "Rossmann Store Sales",
+  "forecast_origin": "2015-07-31",
+  "forecast_start": "2015-08-01",
+  "forecast_end": "2015-10-23",
+  "forecast_horizon_days": 84,
+  "production_model": "LightGBM",
+  "interval_level": 0.9,
+  "limitations": "Revenue, not item units. Future opening and promotion schedules repeated weekly when unavailable. Intervals beyond 28 days are extrapolated. Islamic dates are experimental calendar features."
+}
